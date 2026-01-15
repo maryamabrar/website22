@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Lifestyle | Earbuds & Watches</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+.watch-btn {
+      background-color: #ff0000;
+      color: white;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .watch-btn:hover {
+      background-color: #cc0000;
+    }
+        body {
+            background: #f5f5f5;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #000;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .cart {
+            background: red;
+            padding: 4px 8px;
+            border-radius: 50%;
+            font-size: 14px;
+        }
+
+        /* HEADER */
+        header {
+            background: url("https://via.placeholder.com/1400x400?text=Zero+Lifestyle") center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+        }
+
+        /* SECTION */
+        section {
+            padding: 40px;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* PRODUCT GRID */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card button {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+         .earbuds-btn {
+      background-color: #222;
+      color: #fff;
+      padding: 12px 22px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .earbuds-btn:hover {
+      background-color: #444;
+    }
+    </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav>
+    <h2>Zero Lifestyle</h2>
+    <ul>
+        <li><a href="#earbuds">Earbuds</a></li>
+        <li><a href="#watches">Watches</a></li>
+        <li><a href="#">Cart <span id="cartCount" class="cart">0</span></a></li>
+    </ul>
+</nav>
+<div class="container">
+    <h2 style="text-align:center; margin-bottom:20px;">Our Products</h2>
+
+
+<!-- HEADER -->
+<header>
+    <h1>Premium Earbuds & Smart Watches</h1>
+</header>
+
+<!-- EARBUDS SECTION -->
+<section id="earbuds">
+    <h2>Wireless Earbuds</h2>
+    <div class="products">
+ <!-- 25 Product Cards -->
+        <!-- Earbuds -->
+        <div class="card"><img src="https://picsum.photos/300/200?17">
+            <h3>Studio Earbuds</h3>
+            <p>Rs 900</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?19">
+            <h3>Air Earbuds</h3>
+            <p>Rs 850</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?15">
+            <h3>Noise Cancel Buds</h3>
+            <p>Rs 4000</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?11">
+            <h3>Zero Buds X</h3>
+            <p>Rs 1600</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?1">
+            <h3>Zero Earbuds</h3>
+            <p>Rs 1450</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?2">
+            <h3>Zero Earbuds Pro</h3>
+            <p>Rs 2400</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?3">
+            <h3>Wireless Earbuds</h3>
+            <p>Rs 940</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?4">
+            <h3>Gaming Earbuds</h3>
+            <p>Rs 760</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?5">
+            <h3>Mini Earbuds</h3>
+            <p>Rs 735</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?21">
+            <h3>Lite Earbuds</h3>
+            <p>Rs 930</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?23">
+            <h3>Zero Buds Neo</h3>
+            <p>Rs 650</p>
+            <button>Add to Cart</button></div>
+ 
+        <div class="card"><img src="https://picsum.photos/300/200?25">
+            <h3>Zero Buds Plus</h3>
+            <p>Rs 500</p>
+            <button>Add to Cart</button></div>
+
+
+        <!-- Watches -->
+
+        <div class="card"><img src="https://picsum.photos/300/200?18">
+            <h3>Health Watch</h3>
+            <p>Rs 1600</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?14">
+            <h3>Classic Watch</h3>
+            <p>Rs 500</p>
+            <button>Add to Cart</button></div> 
+        <div class="card"><img src="https://picsum.photos/300/200?12">
+            <h3>Zero Watch X</h3> 
+            <p>Rs 2500</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?6">
+            <h3>Zero Watch</h3>
+            <p>Rs 2100</p>
+            <button>Add to Cart</button>A</div>
+        <div class="card"><img src="https://picsum.photos/300/200?7">
+            <h3>Smart Watch Pro</h3>
+            <p>Rs 800</p><button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?8">
+            <h3>Fitness Watch</h3>
+            <p>Rs 1600</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?9">
+            <h3>Luxury Watch</h3>
+            <p>Rs 1500</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?10">
+            <h3>Digital Watch</h3>
+            <p>Rs 1170</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?16">
+            <h3>Zero Watch Neo</h3>
+            <p>RS 2130</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?20">
+            <h3>Zero Watch Max</h3>
+            <p>Rs 3360</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?22">
+            <h3>Modern Watch</h3>
+            <p>Rs 5000</p>
+            <button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?24">
+            <h3>Smart Watch Lite</h3>
+            <p>Rs 7000</p>
+            <button>Add to Cart</button></div>
+        <!-- Extra Products (to make 25) -->
+        <!-- Mix Earbuds & Watches -->
+        <!-- 11–25 -->

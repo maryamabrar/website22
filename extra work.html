@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .active{
+            background: lightblue;
+            padding: 10px;
+        }
+        .highlight{
+            border: 2px solid blue;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="heading">Welcome</h2>
+    <p class="info">This is a paragraph</p>
+
+
+    <div id="box"></div>
+    <button id="btn">Change Content</button>
+
+
+    <div id="card">Simple Card</div>
+    <button id="styleBtn">Apply Style</button>
+
+<!-- user input -->
+    <input type="text" id="nameInput"
+    placeholder="Type "/>
+    <p>Search : <span id="output"></span></p>
+
+
+    <div id="profile">
+        <h3>User Profile</h3>
+        <p id="details"> Details Hidden</p>
+    </div>
+    <button id="toggleBtn">Toggle Details</button>
+   
+
+
+    <script>
+       
+
+$("#toggleBtn").click(function(){
+    $("#profile").toggleClass("highlight");
+    $("#details").toggle();
+});
+
+
+
+
+
+
+
+   $("#nameInput").keyup(function(){
+    let value = $(this).val();
+    $("#output").text(value);
+   }) ;      
+
+
+        $(document).ready(function(){
+            console.log("Dom Ready");
+        });
+
+
+        // DOM 4
+        $(document).ready(function(){
+            $("#heading").text("welcome to JQuery");
+            $(".info").css({
+                "color": "blue",
+                "background" : "black"
+            });
+        });
+
+
+        // dom 2
+        $("#btn").click(function(){
+            $("#box").html("<b> Content Updated</b>");
+        });
+
+
+
+        $("#styleBtn").click(function(){
+            $("#card").addClass("active");
+        });
+    </script>
+   
+</body>
+</html>

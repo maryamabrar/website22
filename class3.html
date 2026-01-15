@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--val()-->
+    <input type="text" id="name">
+    <button id="btn1">show value</button>
+    <p id="out1"></p>
+
+    <!--text()-->
+    <p id="para">Hello</p>
+    <button id="btn2">change text</button>
+    <!--.html()-->
+    <div id="box">Normal Text</div>
+    <button id="btn3">add bold</button>
+    <!--attribute attr()-->
+    <input type="text"id="input"placeholder="enter name">
+    <button id="btn4">change placeholder</button>
+
+    <script>
+        //val()
+        $("#btn2").click(function(){
+            var v =$("#name").val();
+            $("#out1").text(v);
+        });
+        $("#btn1").click(function(){
+            var v=$("#name").val();
+            $("out1").text(v);
+        });
+        //text()
+        $("btn2").click(function(){
+            var t=$("#para").text();//get
+            $("#para").text(+"world");//set
+        });
+        //html()
+        $("#btn3").click(function(){
+            $("#box").html("<b>bold text </b>") //set
+        });
+    </script>
+</body>
+</html>

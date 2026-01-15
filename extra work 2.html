@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zero Lifestyle | E-Project</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #000;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            margin: 0;
+            color: #00ffcc;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00ffcc;
+        }
+
+        /* Header */
+        header {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 40px;
+        }
+
+        .products h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .product-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        /* Product Card */
+        .card {
+            background-color: white;
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .card button {
+            margin-top: 10px;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            background-color: #000;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .card button:hover {
+            background-color: #00ffcc;
+            color: black;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Zero Lifestyle</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Cart</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<!-- Header -->
+<header>
+    <h1>Welcome to Zero Lifestyle</h1>
+    <p>Premium Smart Watches & Wireless Earbuds</p>
+</header>
+
+<!-- Earbuds Section -->
+<section class="products">
+    <h2>Wireless Earbuds</h2>
+    <div class="product-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1b5" alt="Earbuds">
+            <h3>Zero Earbuds Z1</h3>
+            <p class="price">$49</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df" alt="Earbuds">
+            <h3>Zero Earbuds Z2</h3>
+            <p class="price">$59</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Watches Section -->
+<section class="products">
+    <h2>Smart Watches</h2>
+    <div class="product-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Watch">
+            <h3>Zero Watch Pro</h3>
+            <p class="price">$99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b" alt="Watch">
+            <h3>Zero Watch Ultra</h3>
+            <p class="price">$129</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Zero Lifestyle | E-Project</p>
+</footer>
+
+</body>
+</html>

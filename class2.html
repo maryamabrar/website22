@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+   <button id="btn">Click Me</button>
+    <p id="msg"></p>
+<!-- double click -->
+    <div id="box"  style="width: 100px; height: 100px; background: gray;"></div>
+
+    <!-- mouseover -->
+     <p id="menu">Hover</p>
+
+     <!-- keyup -->
+     <input type="text" id="name">
+     <p id="preview"></p>
+
+
+     <!-- change state management -->
+      <select id="color">
+        <option >Red</option>
+        <option>Blue</option>
+    </select>
+    <p id="result"></p>
+
+
+           <input type="text" id="emaill">
+                      <input type="text" id="email">
+
+<br>
+        <button id="add">Add Button</button>
+        <div id="area"></div>
+
+        <script>
+            $("#add").click(function(){
+                $("#area").append("<button class='dyn'>Dynamic</button>");
+            });
+            $(document).on("click",".dyn",function(){
+                alert("Dynamic Click");
+            });
+            //focus/blur
+            $("#emaill").focus(function(){
+                $(this).css("border","5px solid grey");
+            });
+            //change management state
+            $("#color").change(function(){
+                $("#result").text($(this).val());
+            });
+            //form submit
+            $("#btn").submit(function(e){
+                e.preventDefault();
+                //$("#msg").text("button clicked");
+            });
+        $("#btn").submit(function(){
+           $("#").text("form submit");
+        });
+        //double click
+        $("#box").dblclick(function(){
+         $(this).css("background","pink");
+        });
+        //mouseover
+        $("#menu").mouseover(function(){
+            $(this).css("color","red");
+        });
+        //mouseout
+        $("#maryam").mouseout(function(){
+            $(this).css("color","blue");
+        });
+        //keypress
+        $("#name").keyup(function(){
+            $("#preview").text($(this).val());
+        });
+    </script>
+</body>
+</html>

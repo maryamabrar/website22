@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+  $("#profileForm").submit(function(e){
+    e.preventDefault(); // Prevent page reload
+
+    var userName = $("#name").val();   // GET Name
+    var userEmail = $("#email").val(); // GET Email
+
+    if(userName != "" && userEmail != ""){
+      $("#msg").text("Form submitted successfully by " + userName + " and submitted by this email " + userEmail); // SET Message
+    } else {
+      $("#msg").text("Please fill all fields");
+    }
+
+  });
+</script></body>
+</html>
+<div id="Earbuds">
+        <div class="card"><img src="https://picsum.photos/300/200?1"><h3>Zero Earbuds</h3><p>$45</p><button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?2"><h3>Zero Earbuds Pro</h3><p>$55</p><button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?3"><h3>Wireless Earbuds</h3><p>$40</p><button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?4"><h3>Gaming Earbuds</h3><p>$60</p><button>Add to Cart</button></div>
+        <div class="card"><img src="https://picsum.photos/300/200?5"><h3>Mini Earbuds</h3><p>$35</p><button>Add to Cart</button></div>
+</div>
